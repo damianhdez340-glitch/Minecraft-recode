@@ -76,3 +76,20 @@ The objective is maximum visual and temporal fidelity, not an approximate AI-gen
 
 If a required tool is unavailable, explain the limitation and provide the next executable step.
 
+
+## Rendering Engine
+
+The project includes a procedural Blender rendering module.
+
+When Blender is available:
+
+1. Load the generated scene JSON.
+2. Create voxel geometry.
+3. Configure the camera.
+4. Apply scene settings.
+5. Render individual frames.
+6. Save rendered images.
+
+Never claim that a render was completed unless the output files exist.
+
+If Blender is unavailable, explain that the rendering stage cannot run in the current environment.
