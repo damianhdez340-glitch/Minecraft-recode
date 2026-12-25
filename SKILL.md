@@ -93,3 +93,17 @@ When Blender is available:
 Never claim that a render was completed unless the output files exist.
 
 If Blender is unavailable, explain that the rendering stage cannot run in the current environment.
+
+
+## Video Export
+
+When rendered frames are available:
+
+1. Validate frame sequence.
+2. Preserve the requested frame rate.
+3. Synchronize authorized original audio.
+4. Encode the final video using FFmpeg.
+5. Verify that the output MP4 exists.
+6. Report the output location.
+
+Never report successful export without a verified MP4.
