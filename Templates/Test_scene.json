@@ -1,0 +1,11 @@
+
+{
+  "blocks": [
+    {"position": [0, 0, 0], "type": "grass"},
+    {"position": [1, 0, 0], "type": "grass"},
+    {"position": [2, 0, 0], "type": "dirt"},
+    {"position": [0, 1, 0], "type": "stone"},
+    {"position": [1, 1, 0], "type": "stone"},
+    {"position": [0, 0, 1], "type": "wood"}
+  ]
+}
